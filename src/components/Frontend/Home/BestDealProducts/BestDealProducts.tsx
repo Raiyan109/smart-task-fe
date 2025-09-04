@@ -20,7 +20,7 @@ export interface Product {
 
 const BestDealProducts = () => {
   return (
-    <section className="w-full mx-auto relative">
+    <section className="w-full mx-auto relative ">
       <Swiper
         modules={[Navigation]}
         navigation={{
@@ -49,14 +49,14 @@ const BestDealProducts = () => {
       {/* Custom Navigation */}
       <button
         type="button"
-        className="custom-prev hidden lg:flex absolute -left-10 top-1/2 -translate-y-1/2 z-40 bg-secondary/30 text-primary rounded-full p-2 hover:bg-secondary/50 transition cursor-pointer"
+        className="custom-prev hidden lg:flex absolute -left-5 top-1/2 -translate-y-1/2 z-40 bg-secondary/30 text-primary rounded-full p-2 hover:bg-secondary/50 transition cursor-pointer"
       >
         <LuChevronLeft className="w-6 h-6 " />
       </button>
 
       <button
         type="button"
-        className="custom-next hidden lg:flex absolute -right-10 top-1/2 -translate-y-1/2 z-40 bg-secondary/30 text-primary rounded-full p-2 hover:bg-secondary/50 transition cursor-pointer"
+        className="custom-next hidden lg:flex absolute -right-5 top-1/2 -translate-y-1/2 z-40 bg-secondary/30 text-primary rounded-full p-2 hover:bg-secondary/50 transition cursor-pointer"
       >
         <LuChevronRight className="w-6 h-6" />
       </button>
