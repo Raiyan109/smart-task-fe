@@ -47,19 +47,28 @@ const BestDealProducts = () => {
       </Swiper>
 
       {/* Custom Navigation */}
-      <button
-        type="button"
-        className="custom-prev hidden lg:flex absolute -left-5 top-1/2 -translate-y-1/2 z-40 bg-secondary/30 text-primary rounded-full p-2 hover:bg-secondary/50 transition cursor-pointer"
-      >
-        <LuChevronLeft className="w-6 h-6 " />
-      </button>
+    
+      <div className="hidden lg:flex absolute lg:left-[5px xl:left-[15px] -translate-x-full top-1/2 -translate-y-1/2 z-40  ">
+        <button
+          type="button"
+          className="custom-prev flex items-center justify-center !w-8 !h-8 xl:!w-10 xl:!h-10 
+             bg-secondary/30 text-primary hover:bg-secondary/50 
+             rounded-full z-40 cursor-pointer"
+        >
+          <LuChevronLeft className="w-6 h-6" />
+        </button>
+      </div>
 
-      <button
-        type="button"
-        className="custom-next hidden lg:flex absolute -right-5 top-1/2 -translate-y-1/2 z-40 bg-secondary/30 text-primary rounded-full p-2 hover:bg-secondary/50 transition cursor-pointer"
-      >
-        <LuChevronRight className="w-6 h-6" />
-      </button>
+      <div className="hidden lg:flex absolute right-0 lg:right-[5px] xl:right-[15px] translate-x-full top-1/2 -translate-y-1/2 z-40">
+        <button
+          type="button"
+          className="custom-next flex items-center justify-center !w-8 !h-8 xl:!w-10 xl:!h-10 
+             bg-secondary/30 text-primary hover:bg-secondary/50 
+             rounded-full z-40 cursor-pointer"
+        >
+          <LuChevronRight className="w-6 h-6" />
+        </button>
+      </div>
     </section>
   );
 };

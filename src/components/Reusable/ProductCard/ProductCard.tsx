@@ -51,12 +51,12 @@ const ProductCard = ({ product }: ProductCardProps) => {
       {/* button section */}
       <div className="flex items-center gap-2 justify-between">
         {/* view details button */}
-        <button className="w-full bg-secondary text-primary text-[10px] xl:text-sm font-medium  py-1.5 rounded-lg hover:bg-secondary/90 transition">
+        <button className="w-full bg-secondary text-primary text-[10px] xl:text-sm font-medium  py-1.5 rounded-lg hover:bg-secondary/90 transition cursor-pointer">
           View Details
         </button>
 
         {/* cart button */}
-        <button className="w-full bg-tertiary text-primary text-[10px]  xl:text-sm font-medium py-1.5 rounded-lg hover:bg-tertiary/90 transition">
+        <button className="w-full bg-tertiary text-primary text-[10px]  xl:text-sm font-medium py-1.5 rounded-lg hover:bg-tertiary/90 transition cursor-pointer">
           Add to Cart
         </button>
       </div>
