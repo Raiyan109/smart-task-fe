@@ -1,7 +1,6 @@
 "use client";
-
-import { Product } from "@/components/Frontend/Home/BestDealProducts/BestDealProducts";
 import { FaBangladeshiTakaSign } from "react-icons/fa6";
+import { Product } from "../ProductWrapper/ProductSlider";
 
 interface ProductCardProps {
   product: Product;
