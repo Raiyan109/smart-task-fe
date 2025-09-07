@@ -1,11 +1,12 @@
 "use client";
+import Container from "@/components/Reusable/Container/Container";
 import Link from "next/link";
 
 const Footer = () => {
   return (
     <footer className="bg-secondary text-background font-inter">
       {/* Main footer content */}
-      <div className="max-w-7xl mx-auto px-4 py-12">
+      <Container className="py-12">
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
           {/* Company Section */}
           <div>
@@ -111,7 +112,7 @@ const Footer = () => {
             </div>
           </div>
         </div>
-      </div>
+      </Container>
 
       {/* Contact and copyright section */}
       <div className="border-t border-background/70 mb-14 xl:mb-0">
