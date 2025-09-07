@@ -1,5 +1,6 @@
 import BannerWrapper from "@/components/Frontend/Home/Banner/BannerWrapper";
 import BestDealProducts from "@/components/Frontend/Home/BestDealProducts/BestDealProducts";
+import Brands from "@/components/Frontend/Home/Brands/Brands";
 import CategoryWrapper from "@/components/Frontend/Home/Category/CategoryWrapper";
 import HotDealWrapper from "@/components/Frontend/Home/HotDeal/HotDealWrapper";
 import PosterOne from "@/components/Frontend/Home/Poster/PosterOne";
@@ -22,6 +23,7 @@ const Home = () => {
       <PosterTwo />
       <TrendingProducts />
       <HotDealWrapper />
+      <Brands />
     </section>
   );
 };

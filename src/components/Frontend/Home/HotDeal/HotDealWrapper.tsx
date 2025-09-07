@@ -4,7 +4,7 @@ import HotDealimg from "./HotDealimg";
 
 const HotDealWrapper = () => {
   return (
-    <section className="bg-foreground">
+    <section className="bg-background">
       <Container>
         <section className="grid grid-cols-1 lg:grid-cols-3 gap-4 py-2 lg:py-5">
           {/* Main Banner */}
