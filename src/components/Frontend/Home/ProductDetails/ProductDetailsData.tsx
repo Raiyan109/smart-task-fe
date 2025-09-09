@@ -32,9 +32,9 @@ const ProductDetailsData = ({ product }: ProductDetailsProps) => {
   };
 
   return (
-    <section>
+    <section className="lg:grid grid-cols-2 mt-5 space-x-5">
       {/* image section */}
-      <div className="flex flex-col-reverse lg:flex-row gap-2 h-[420px] md:h-[550px] mb-10">
+      <div className="flex flex-col-reverse lg:flex-row gap-2 h-[420px] md:h-[550px] lg:h-[480px] mb-10 sticky top-0">
         {/* Thumbnail list */}
         <div className="flex flex-row lg:flex-col gap-3 scrollbar-thin w-full lg:w-auto max-w-[320px]">
           {/* Main image thumbnail */}
@@ -114,23 +114,29 @@ const ProductDetailsData = ({ product }: ProductDetailsProps) => {
           </div>
         </div>
 
-        {/* products name */}
         <div className="mt-5 bg-foreground p-3 rounded">
-          <h2 className="text-xl font-medium">{name}</h2>
-          {/* short discription {variant, storage, color} */}
-          <div className="bg-tertiary/20 border border-borderColor p-2 rounded mt-2">
-            <p className="text-sm">
-              <span>Blue Shadow </span>| <span>12/256GB</span> |{" "}
-              <span>Dual Sim</span>
-            </p>
-          </div>
+          <div className="md:flex justify-between">
+            <div className="">
+              {/* products name */}
+              <h2 className="text-xl font-medium">{name}</h2>
+              {/* short discription {variant, storage, color} */}
+              <div className="bg-tertiary/20 border border-borderColor p-2 rounded mt-2 w-fit">
+                <p className="text-sm">
+                  <span>Blue Shadow </span>| <span>12/256GB</span> |{" "}
+                  <span>Dual Sim</span>
+                </p>
+              </div>
+            </div>
 
-          {/* price section */}
-          <div className="mt-2">
-            <h3 className="font-semibold text-borderColor">BDT {main_price}</h3>
-            <p className="line-through text-sm text-secondary/40">
-              BDT {discount_percent}
-            </p>
+            {/* price section */}
+            <div className="mt-2">
+              <h3 className="font-semibold text-borderColor md:text-lg">
+                BDT {main_price}
+              </h3>
+              <p className="line-through text-sm text-secondary/40 md:text-base">
+                BDT {discount_percent}
+              </p>
+            </div>
           </div>
 
           {/* review section */}
@@ -186,8 +192,8 @@ const ProductDetailsData = ({ product }: ProductDetailsProps) => {
 
         {/* variant section */}
         <div className="mt-3 bg-foreground p-3 rounded">
-          <h2>
-            Color: <span>Blue</span>
+          <h2 className="md:text-lg font-semibold">
+            Color: <span className="font-normal text-sm">Blue</span>
           </h2>
 
           {/* variant image */}
@@ -207,16 +213,16 @@ const ProductDetailsData = ({ product }: ProductDetailsProps) => {
           {/* variant */}
           <div className="mt-2">
             <h2 className="font-semibold uppercase">Region/Variant</h2>
-            <div className="flex flex-col space-y-1 mt-2">
-              <h2 className="bg-tertiary px-3 py-1.5 rounded w-fit text-xs">
+            <div className="flex flex-col md:flex-row md:items-center gap-2 mt-2">
+              <span className="bg-tertiary px-2 py-1 rounded w-fit text-xs">
                 USA (Dual e-Sim)
-              </h2>
-              <h2 className="bg-background border border-borderColor px-3 py-1.5 rounded w-fit text-xs">
+              </span>
+              <span className="bg-background border border-borderColor px-2 py-1 rounded w-fit text-xs">
                 SG/UAE (Sim + e-Sim)
-              </h2>
-              <h2 className="bg-background border border-borderColor px-3 py-1.5 rounded w-fit text-xs">
+              </span>
+              <span className="bg-background border border-borderColor px-2 py-1 rounded w-fit text-xs">
                 USA (Sim + e-Sim)
-              </h2>
+              </span>
             </div>
           </div>
 
