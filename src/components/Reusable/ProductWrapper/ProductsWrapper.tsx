@@ -3,7 +3,7 @@
 import Container from "@/components/Reusable/Container/Container";
 import Link from "next/link";
 import ProductSlider from "./ProductSlider";
-import { Product } from "./ProductSlider";
+import { Product } from "@/types/productTypes";
 
 interface ProductsWrapperProps {
   name: string;
