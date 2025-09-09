@@ -18,7 +18,7 @@ const ProductCard = ({ product }: ProductCardProps) => {
     slug,
   } = product;
   return (
-    <section className="group flex flex-col bg-primary p-2 rounded-xl h-[320px] lg:h-[350px]">
+    <section className="group flex flex-col bg-primary p-2 py-3 rounded-xl h-[320px] lg:h-[350px]">
       <div className="flex-grow">
         <div className="relative w-full h-48 overflow-hidden rounded-md mb-4">
           <img
