@@ -1,4 +1,3 @@
-import Container from "@/components/Reusable/Container/Container";
 import { Metadata } from "next";
 
 type ProductCategoriesProps = {
@@ -31,12 +30,9 @@ const CategoriesFilterPage = ({ params }: ProductCategoriesProps) => {
   const { slug } = params;
 
   return (
-    <section>
-      <Container>
-        
-        <h2>{slug}</h2>
-      </Container>
-    </section>
+    <main>
+      <h2>{slug}</h2>
+    </main>
   );
 };
 

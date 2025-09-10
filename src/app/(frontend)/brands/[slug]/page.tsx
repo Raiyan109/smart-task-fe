@@ -1,5 +1,5 @@
 const BrandsNameProducts = () => {
-  return <div>BrandsNameProducts</div>;
+  return <main>BrandsNameProducts</main>;
 };
 
 export default BrandsNameProducts;
