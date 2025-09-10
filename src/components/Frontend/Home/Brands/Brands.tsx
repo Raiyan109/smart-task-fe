@@ -61,7 +61,7 @@ const Brands: React.FC = () => {
           <div className="flex justify-between items-center mb-4">
             <h2 className="text-lg font-semibold">Shop By Brands</h2>
             <Link
-              href="/"
+              href="/brands"
               className="text-xs lg:text-sm lg:font-medium text-tertiary border border-tertiary px-1.5 py-0.5 lg:px-3 lg:py-2 rounded-md"
             >
               SEE ALL
