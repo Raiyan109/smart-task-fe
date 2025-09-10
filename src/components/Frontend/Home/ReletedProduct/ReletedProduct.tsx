@@ -1,4 +1,4 @@
-import ProductsWrapper from "@/components/Reusable/ProductWrapper/ProductsWrapper";
+import ProductsWrapper from "@/components/Frontend/ProductWrapper/ProductsWrapper";
 import { products } from "@/data/ProductData";
 
 const ReletedProduct = () => {

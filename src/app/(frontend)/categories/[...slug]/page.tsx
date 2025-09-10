@@ -1,3 +1,4 @@
+import FilterPage from "@/components/Frontend/Filter/FilterPage";
 import { Metadata } from "next";
 
 type ProductCategoriesProps = {
@@ -32,6 +33,7 @@ const CategoriesFilterPage = ({ params }: ProductCategoriesProps) => {
   return (
     <main>
       <h2>{slug}</h2>
+      <FilterPage />
     </main>
   );
 };
