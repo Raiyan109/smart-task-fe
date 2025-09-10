@@ -12,7 +12,7 @@ const CategoryWrapper = () => {
             Shop by Categories
           </h2>
           <Link
-            href="/"
+            href="/categories"
             className="text-xs lg:text-sm lg:font-medium text-tertiary  border border-tertiary px-1.5 py-0.5 lg:px-3 lg:py-2 rounded-md"
           >
             SEE ALL

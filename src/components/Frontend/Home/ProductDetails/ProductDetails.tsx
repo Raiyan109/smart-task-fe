@@ -6,19 +6,22 @@ import ProductDetailsData from "./ProductDetailsData";
 
 interface ProductDetailsProps {
   product: Product;
+  slug: string;
 }
-const ProductDetails = ({ product }: ProductDetailsProps) => {
- 
+const ProductDetails = ({ product, slug }: ProductDetailsProps) => {
   return (
     <section>
       <h2 className="flex items-center space-x-2 my-3 ">
-        {" "}
-        <FaHome /> <Link href={"/product"}>/ Product</Link> <span>/ Phone</span>
+        <Link href="/">
+          <FaHome />
+        </Link>
+        <Link href="/categories/category-name"> / Categoreis</Link>{" "}
+        <Link href="/brands/brands-name">/ Brands</Link>
+        <span>/ Product Name</span>
       </h2>
       {/* product deatils section */}
       <section>
-       <ProductDetailsData product={product}/> 
-
+        <ProductDetailsData product={product} />
       </section>
     </section>
   );

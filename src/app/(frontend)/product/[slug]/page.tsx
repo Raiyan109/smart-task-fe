@@ -12,7 +12,7 @@ interface ProductDetailsProps {
 
 export async function generateMetadata(
   { params }: ProductDetailsProps,
-  parent: ResolvingMetadata
+  // parent: ResolvingMetadata
 ): Promise<Metadata> {
   const { slug } = params;
 
@@ -42,7 +42,7 @@ const ProductDetailPage = async ({ params }: ProductDetailsProps) => {
   return (
     <section className="bg-background">
       <Container>
-        <ProductDetails product={product} />
+        <ProductDetails product={product} slug={slug} />
       </Container>
     </section>
   );

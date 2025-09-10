@@ -1,6 +1,6 @@
 "use client";
 
-import ProductCard from "@/components/Reusable/ProductCard/ProductCard";
+import ProductCard from "@/components/Frontend/ProductCard/ProductCard";
 import { Product } from "@/types/productTypes";
 import { LuChevronLeft, LuChevronRight } from "react-icons/lu";
 import "swiper/css";
