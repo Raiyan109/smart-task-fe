@@ -22,6 +22,7 @@ type LinkItem = {
 
 type MenuItem = {
   name: string;
+  href: string;
   icon: JSX.Element;
   links: LinkItem[];
 };
@@ -33,6 +34,7 @@ const MainNavbar = () => {
   const menuItems: MenuItem[] = [
     {
       name: "PHONES",
+      href: "/phones",
       icon: <FaMobileAlt className="inline mr-1" />,
       links: [
         { label: "iPhone", href: "/phones/iphone" },
@@ -43,6 +45,7 @@ const MainNavbar = () => {
     },
     {
       name: "TABLET",
+      href: "/tablet",
       icon: <FaTabletAlt className="inline mr-1" />,
       links: [
         { label: "iPad", href: "/tablet/ipad" },
@@ -52,6 +55,7 @@ const MainNavbar = () => {
     },
     {
       name: "LAPTOP",
+      href: "/laptop",
       icon: <FaLaptop className="inline mr-1" />,
       links: [
         { label: "MacBook", href: "/laptop/macbook" },
@@ -62,6 +66,7 @@ const MainNavbar = () => {
     },
     {
       name: "SMART WATCH",
+      href: "/watch",
       icon: <FaClock className="inline mr-1" />,
       links: [
         { label: "Apple Watch", href: "/watch/apple" },
@@ -71,6 +76,7 @@ const MainNavbar = () => {
     },
     {
       name: "GADGET",
+      href: "/gadget",
       icon: <FaCogs className="inline mr-1" />,
       links: [
         { label: "VR Headsets", href: "/gadget/vr" },
@@ -80,6 +86,7 @@ const MainNavbar = () => {
     },
     {
       name: "ACCESSORIES",
+      href: "/accessories",
       icon: <FaCogs className="inline mr-1" />,
       links: [
         { label: "Adapters", href: "/accessories/adapters" },
@@ -93,6 +100,7 @@ const MainNavbar = () => {
     },
     {
       name: "SOUNDS",
+      href: "/sounds",
       icon: <FaHeadphones className="inline mr-1" />,
       links: [
         { label: "Headphones", href: "/sounds/headphones" },
@@ -101,6 +109,7 @@ const MainNavbar = () => {
     },
     {
       name: "SMART TV",
+      href: "/tv",
       icon: <FaTv className="inline mr-1" />,
       links: [
         { label: "Samsung", href: "/tv/samsung" },
@@ -134,10 +143,13 @@ const MainNavbar = () => {
                 onMouseLeave={() => setHovered(null)}
               >
                 {/* Menu Title with Icon */}
-                <span className="cursor-pointer text-sm font-medium hover:text-tertiary transition flex items-center gap-1">
+                <Link
+                  href={`/categories${item?.href}`}
+                  className="cursor-pointer text-sm font-medium hover:text-tertiary transition flex items-center gap-1"
+                >
                   {item.icon}
                   {item.name}
-                </span>
+                </Link>
 
                 {/* Dropdown */}
                 {item.links.length > 0 && hovered === idx && (
@@ -145,7 +157,7 @@ const MainNavbar = () => {
                     {item.links.map((link, i) => (
                       <Link
                         key={i}
-                        href={link.href}
+                        href={`/categories${link.href}`}
                         className="text-gray-700 text-sm hover:text-tertiary transition"
                       >
                         {link.label}

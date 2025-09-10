@@ -42,7 +42,7 @@ const ProductDetailPage = async ({ params }: ProductDetailsProps) => {
   return (
     <section className="bg-background">
       <Container>
-        <ProductDetails product={product} />
+        <ProductDetails product={product} slug={slug} />
       </Container>
     </section>
   );
